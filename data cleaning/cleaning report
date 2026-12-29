@@ -1,0 +1,32 @@
+
+
+rows and colums =(100200, 25)
+colums names=Index(['order_id', 'order_date', 'customer_id', 'customer_segment',
+       'signup_date', 'city', 'state', 'sales_channel', 'product_id',
+       'product_category', 'brand', 'quantity', 'unit_price', 'discount_pct',
+       'gross_sales', 'net_sales', 'unit_cost', 'profit', 'shipping_fee',
+       'payment_method', 'payment_status', 'order_status', 'delivery_date',
+       'return_reason', 'refund_amount'],
+      dtype='object')
+
+data type mismatch
+order date,signup date,delivery date data type are object need to convert it into datetime
+
+null value
+customer_segment      151
+signup_date           200
+city                  301
+brand                 151
+return_reason       93217
+
+
+capitalization problems 
+colums like city and order status has wrong capitalization
+
+exact duplicate 
+200 exact duplicates found along woth 200 order id duplicaytes
+
+inconsistent value 
+quantity has 0 
+disxount has 1.5 
+shipping fees 0 it may be true depends on the condition 
